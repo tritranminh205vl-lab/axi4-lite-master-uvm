@@ -1,0 +1,10 @@
+name: Master regression
+on: [push, pull_request]
+jobs:
+  basic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y iverilog
+      - run: make test
+      - run: make eda && git diff --exit-code playground
