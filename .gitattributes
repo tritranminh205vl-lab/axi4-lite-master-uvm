@@ -1,2 +1,3 @@
 *.sh text eol=lf
 playground/* text eol=lf
+v2/playground/* text eol=lf

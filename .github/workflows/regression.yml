@@ -8,3 +8,10 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y iverilog
       - run: make test
       - run: make eda && git diff --exit-code playground
+  pipelined:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y iverilog
+      - run: make test-v2
+      - run: make eda-v2 && git diff --exit-code v2/playground

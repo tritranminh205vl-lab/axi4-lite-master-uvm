@@ -1,0 +1,70 @@
+seed 1
+V2 checked=10064 aborted=12 full=26219 overlap=7469 two_each=240 B_and_R=825 stalled=9983 reordered=352 refill=10060
+v2/top.sv:57: $finish called at 262550000 (1ps)
+seed 2
+V2 checked=10064 aborted=12 full=26590 overlap=7368 two_each=242 B_and_R=832 stalled=10189 reordered=324 refill=10060
+v2/top.sv:57: $finish called at 266260000 (1ps)
+seed 3
+V2 checked=10064 aborted=12 full=26412 overlap=7439 two_each=220 B_and_R=804 stalled=9893 reordered=330 refill=10060
+v2/top.sv:57: $finish called at 264500000 (1ps)
+seed 4
+V2 checked=10064 aborted=12 full=26450 overlap=7483 two_each=191 B_and_R=828 stalled=10158 reordered=321 refill=10060
+v2/top.sv:57: $finish called at 264830000 (1ps)
+seed 5
+V2 checked=10064 aborted=12 full=26309 overlap=7533 two_each=222 B_and_R=849 stalled=9937 reordered=340 refill=10060
+v2/top.sv:57: $finish called at 263450000 (1ps)
+seed 6
+V2 checked=10064 aborted=12 full=26372 overlap=7465 two_each=197 B_and_R=839 stalled=10119 reordered=318 refill=10060
+v2/top.sv:57: $finish called at 264060000 (1ps)
+seed 7
+V2 checked=10064 aborted=12 full=26430 overlap=7526 two_each=195 B_and_R=836 stalled=10100 reordered=326 refill=10060
+v2/top.sv:57: $finish called at 264680000 (1ps)
+seed 8
+V2 checked=10064 aborted=12 full=26265 overlap=7495 two_each=194 B_and_R=843 stalled=10067 reordered=322 refill=10060
+v2/top.sv:57: $finish called at 263010000 (1ps)
+seed 9
+V2 checked=10064 aborted=12 full=26358 overlap=7549 two_each=202 B_and_R=829 stalled=10210 reordered=351 refill=10060
+v2/top.sv:57: $finish called at 263930000 (1ps)
+seed 10
+V2 checked=10064 aborted=12 full=26571 overlap=7626 two_each=231 B_and_R=802 stalled=10139 reordered=346 refill=10060
+v2/top.sv:57: $finish called at 266040000 (1ps)
+seed 11
+V2 checked=10064 aborted=12 full=26385 overlap=7525 two_each=209 B_and_R=823 stalled=10005 reordered=364 refill=10060
+v2/top.sv:57: $finish called at 264290000 (1ps)
+seed 12
+V2 checked=10064 aborted=12 full=26203 overlap=7364 two_each=215 B_and_R=839 stalled=10025 reordered=338 refill=10060
+v2/top.sv:57: $finish called at 262370000 (1ps)
+seed 13
+V2 checked=10064 aborted=12 full=26574 overlap=7501 two_each=237 B_and_R=816 stalled=10141 reordered=348 refill=10060
+v2/top.sv:57: $finish called at 266140000 (1ps)
+seed 14
+V2 checked=10064 aborted=12 full=26355 overlap=7527 two_each=214 B_and_R=834 stalled=10152 reordered=348 refill=10060
+v2/top.sv:57: $finish called at 263960000 (1ps)
+seed 15
+V2 checked=10064 aborted=12 full=26528 overlap=7492 two_each=217 B_and_R=816 stalled=10168 reordered=337 refill=10060
+v2/top.sv:57: $finish called at 265620000 (1ps)
+seed 16
+V2 checked=10064 aborted=12 full=26514 overlap=7698 two_each=222 B_and_R=795 stalled=10292 reordered=334 refill=10060
+v2/top.sv:57: $finish called at 265480000 (1ps)
+seed 17
+V2 checked=10064 aborted=12 full=26322 overlap=7374 two_each=208 B_and_R=845 stalled=9896 reordered=321 refill=10060
+v2/top.sv:57: $finish called at 263570000 (1ps)
+seed 18
+V2 checked=10064 aborted=12 full=26499 overlap=7460 two_each=226 B_and_R=797 stalled=10139 reordered=334 refill=10060
+v2/top.sv:57: $finish called at 265380000 (1ps)
+seed 19
+V2 checked=10064 aborted=12 full=26510 overlap=7426 two_each=176 B_and_R=822 stalled=10059 reordered=359 refill=10060
+v2/top.sv:57: $finish called at 265430000 (1ps)
+seed 20
+V2 checked=10064 aborted=12 full=26379 overlap=7551 two_each=214 B_and_R=842 stalled=10065 reordered=315 refill=10060
+v2/top.sv:57: $finish called at 264160000 (1ps)
+1 AWADDR=addr[aw]^4 FATAL: v2/check.svh:35: AW
+2 ARADDR=addr[ar]^4 FATAL: v2/check.svh:50: AR
+3 WDATA=~payload[w] FATAL: v2/check.svh:40: W
+4 WSTRB=15 FATAL: v2/check.svh:40: W
+5 count<4 FATAL: v2/check.svh:26: credit
+6 rsp_valid FATAL: v2/check.svh:26: credit
+7 rsp_err=0 FATAL: v2/check.svh:28: response mismatch
+8 result[r]<=~RDATA FATAL: v2/check.svh:28: response mismatch
+9 status[b]<=0 FATAL: v2/check.svh:28: response mismatch
+10 if(WVALID) FATAL: v2/check.svh:32: issue order
