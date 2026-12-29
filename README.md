@@ -13,6 +13,7 @@ ten mutation checks, or use the [EDA Playground files](v2/playground).
 
 ## Version 1 · Single outstanding request
 
+**[Run Version 1 on EDA Playground](https://www.edaplayground.com/x/HVNX)** with Siemens Questa 2025.2 and UVM 1.2.
 
 A 32-bit single-outstanding AXI4-Lite master with a UVM 1.2 testbench.
 This project carries the upstream request/response contract, byte prediction
