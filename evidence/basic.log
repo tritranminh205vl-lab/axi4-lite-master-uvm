@@ -1,0 +1,80 @@
+seed 1
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 78180000 (1ps)
+seed 2
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 78910000 (1ps)
+seed 3
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 77870000 (1ps)
+seed 4
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 78620000 (1ps)
+seed 5
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 76490000 (1ps)
+seed 6
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 77420000 (1ps)
+seed 7
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 77520000 (1ps)
+seed 8
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 77550000 (1ps)
+seed 9
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 77610000 (1ps)
+seed 10
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 78110000 (1ps)
+seed 11
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 77600000 (1ps)
+seed 12
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 75500000 (1ps)
+seed 13
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 76640000 (1ps)
+seed 14
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 79160000 (1ps)
+seed 15
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 76460000 (1ps)
+seed 16
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 77730000 (1ps)
+seed 17
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 78380000 (1ps)
+seed 18
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 78120000 (1ps)
+seed 19
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 77820000 (1ps)
+seed 20
+PASS checked=560 aborted=4
+tb/top.sv:70: $finish called at 76860000 (1ps)
+mutation 1
+FATAL: tb/check.svh:26: missing or repeated VALID
+mutation 2
+FATAL: tb/check.svh:28: W payload
+mutation 3
+FATAL: tb/check.svh:28: W payload
+mutation 4
+FATAL: tb/check.svh:27: AW payload
+mutation 5
+FATAL: tb/check.svh:32: response order
+mutation 6
+FATAL: tb/check.svh:26: missing or repeated VALID
+mutation 7
+FATAL: tb/check.svh:19: upstream response
+mutation 8
+FATAL: tb/check.svh:19: upstream response
+mutation 9
+FATAL: tb/check.svh:13: reset valid
+mutation 10
+FATAL: tb/check.svh:16: response timing
