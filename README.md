@@ -2,6 +2,8 @@
 
 ## [Version 2 · Four outstanding requests](v2/README.md)
 
+**[Run Version 2 on EDA Playground](https://www.edaplayground.com/x/Th6R)** with Siemens Questa 2025.2 and UVM 1.2.
+
 The pipelined master runs reads and writes concurrently, buffers responses
 and supports upstream backpressure with in-order retirement. The UVM slave
 has its own sequencer. Run `make test-v2` for the 20-seed regression and

@@ -1,5 +1,7 @@
 # V2 · Four outstanding AXI4-Lite transfers
 
+**[Run Version 2 on EDA Playground](https://www.edaplayground.com/x/Th6R)** with Siemens Questa 2025.2 and UVM 1.2.
+
 [Master](master.sv) · [UVM agents](agents.sv) · [BFMs](bus.sv) · [Scoreboard](check.svh) · [SVA and coverage](protocol.svh) · [EDA files](playground)
 
 ## Using the master
