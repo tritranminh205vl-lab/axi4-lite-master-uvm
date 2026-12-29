@@ -1,5 +1,17 @@
 # AXI4-Lite Master Verification
 
+## [Version 2 · Four outstanding requests](v2/README.md)
+
+The pipelined master runs reads and writes concurrently, buffers responses
+and supports upstream backpressure with in-order retirement. The UVM slave
+has its own sequencer. Run `make test-v2` for the 20-seed regression and
+ten mutation checks, or use the [EDA Playground files](v2/playground).
+
+[Questa V2 results](evidence/questa-v2.log) · [Icarus V2 results](evidence/v2.log) · [GitHub Actions](https://github.com/tritranminh205vl-lab/axi4-lite-master-uvm/actions/workflows/regression.yml)
+
+## Version 1 · Single outstanding request
+
+
 A 32-bit single-outstanding AXI4-Lite master with a UVM 1.2 testbench.
 This project carries the upstream request/response contract, byte prediction
 and two-level regression approach from [my APB4 project](https://github.com/tritranminh205vl-lab/apb4-rtl-dv/tree/b35cbf1)
@@ -54,3 +66,4 @@ outside the window. The upstream consumer must always accept responses.
 See the [verification plan](docs/verification.md) and [Arm IHI 0022H](https://developer.arm.com/documentation/ihi0022/h/).
 Concurrent read/write, multiple outstanding transfers and upstream response stalls
 remain extensions beyond this single-request architecture.
+
